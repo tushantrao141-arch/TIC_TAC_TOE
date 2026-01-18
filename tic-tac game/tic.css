@@ -1,0 +1,80 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box; 
+}
+.msg-container{
+    /* display:initial; */
+    /* z-index:-1; */
+   height:30vmin;
+}
+p{
+    margin-top: 80px;
+}
+.newgame{
+    margin-top: 200px;
+}
+.msg{
+    color:antiquewhite;
+    font-size:8vmin;
+}
+.newgame{
+    padding:1rem;
+    font-size:1.25rem;
+    background-color:black;
+    color:white;
+    border-radius:1rem;
+    border:none;
+    cursor:pointer;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 50px;
+}
+
+body {
+    background-color: aquamarine;
+    text-align: center;
+    z-index:5;
+}
+
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 200px); /* 3 columns of 200px each */
+    grid-template-rows: repeat(3, 200px);   /* 3 rows of 200px each */
+    gap: 5px; /* Space between grid items */
+    justify-content: center; /* Center the grid horizontally */
+    margin-top: 50px;
+}
+
+.box {
+    height: 170px;
+    width: 170px;
+    border-radius: 20px;
+    background-color: blanchedalmond;
+    display: flex; /* Flexbox for centering content inside */
+    justify-content: center;
+    align-items: center;
+    border: none; /* Remove border */
+    cursor: pointer;
+    font-size: 80px;
+    color:red;
+}
+
+.btn1 {
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    height: 30px;
+    width: 100px; 
+    margin: 20px auto; 
+    cursor: pointer;
+    border: none;
+    font-size: 16px; 
+}

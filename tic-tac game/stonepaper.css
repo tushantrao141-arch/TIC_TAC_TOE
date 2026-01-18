@@ -1,0 +1,67 @@
+body {
+    background-color: bisque;
+    /* display:inline; */
+}
+* {
+    margin: 0;
+    padding: 0;
+}
+.heading {
+    display: flex;
+    background-color: skyblue;
+    color: white;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+.box{
+    cursor:pointer;
+    border:none;
+}
+#rock {
+    display:inline-block;
+    width: 150px;
+    height: 150px;
+    background-color: coral;
+    border-radius: 50%;
+    margin-right: 10%;
+    margin-top:100px;
+    margin-left:10%;
+}
+#paper {
+    display:inline-block;
+    width: 150px;
+    height: 150px;
+  margin-top:100px;
+  margin-right:10%;
+    background-color: mediumorchid;
+    border-radius: 50%;
+}
+#scissor{
+    display:inline-block;
+    width: 150px;
+    height: 150px;
+  margin-top:100px;
+  margin-right:30%;
+  border-radius:50%;
+  background-color: cornflowerblue;
+}
+.scoreY{
+    display:inline-block;
+    font-size: 40px;
+    margin-left:250px;
+    margin-top:80px;
+}
+.scoreC{
+    display:inline-block;
+    font-size: 40px;
+    margin-left:250px;
+    margin-top:80px;   
+}
+.score{
+    display:inline-block;
+    font-size: 30px;
+    margin-left:250px;
+    margin-top:80px; 
+}
